@@ -1,0 +1,1 @@
+"""Smart File Organizer - Automatically organize files in your Downloads folder."""
